@@ -1,0 +1,103 @@
+#home{
+        color: rgb(22, 24, 24);
+    }
+#nav_bar{
+    background-color: rgb(20, 71, 71);
+}
+#nav_bar a{
+    color: rgb(233, 239, 239);
+    margin-left: 5%;
+    margin-top: 10px;
+    text-decoration: none;
+}
+#nav_bar a:hover{
+    background-color: rgb(89, 110, 149);
+}
+#slider{
+    height: 100px;
+    width: 100%;
+    background-color: cornflowerblue;
+}
+.container{
+    height: 200px;
+    width: 100%;
+    background-color: darksalmon;
+    display: flex;
+    gap: 50px;
+}
+.product{
+    width:200px;
+    height: 200px;
+    background-color: rgb(165, 86, 99);
+    color: aliceblue;
+}
+img{
+    height: 182px;
+    width: 200px;
+}
+#login_form{
+    height: 200px;
+    width: 400px;
+    color: antiquewhite;
+    background-color: rgb(6, 83, 57);
+    text-align: center;
+    margin-top: 10%;
+    margin-left: 20%;
+    padding: 20px;
+    border: 2px solid rgb(115, 168, 168);
+    border-radius: 10px;
+    box-shadow: 10px 14px 3px rgb(115, 168, 168);
+}
+#login_form input{
+    padding:6px;
+    margin-top: 15px;
+}
+#submit{
+    background-color: rgb(62, 86, 38);
+    color: antiquewhite;
+}
+*{
+    font-size: large;
+}
+#register_form{
+    height: 350px;
+    width: 380px;
+    color: rgb(241, 245, 238);
+    background-color: rgb(6, 83, 57);
+    text-align: center;
+    margin-top: 5%;
+    margin-left: 20%;
+    padding: 20px;
+    border: 2px solid rgb(115, 168, 168);
+    border-radius: 10px;
+    box-shadow: 10px 14px 3px rgb(115, 168, 168);
+}
+#register_form input{
+    padding:5px;
+    margin-top: 15px;
+}
+#register_form label{
+    display:inline-block;
+}
+#submit_bin{
+    background-color: rgb(15, 90, 66);
+    color: antiquewhite;
+}
+#submit:hover{
+    background-color: rgb(16, 99, 66);
+    color: rgb(7, 30, 30);
+    cursor: pointer;
+}
+#submit_bin:hover{
+    background-color: rgb(26, 68, 11);
+    color: rgb(227, 234, 224);
+    cursor: pointer;
+
+}
+footer{
+    height: 100px;
+    width: 100%px;
+    background-color: grey;
+    color: black;
+    text-align: center;
+}
