@@ -17,6 +17,29 @@
     height: 100px;
     width: 100%;
     background-color: cornflowerblue;
+    display: flex;
+}
+#left_panel{
+    width: 30%;
+    background-color: bisque;
+}
+#left_panel img{
+    height: 150px;
+    width: 473px;
+}
+#right_panel{
+    width: 70%;
+    background-color: rgb(216, 164, 111);
+}
+#top,#bottom{
+    height: 50%;
+    width:100%;
+}
+#top{
+    background-color: rgb(215, 175, 75);
+}
+#bottom{
+    background-color: rgb(119, 163, 128);
 }
 .container{
     height: 200px;
