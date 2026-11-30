@@ -48,6 +48,54 @@
     display: flex;
     gap: 50px;
 }
+.container span{
+    background-color: rgb(152, 125, 177);
+    text-align: center;
+    padding: 10px;
+    color: black;
+    width: 100%;
+    height: 200px;
+    font-size: large;
+    font-weight: bold;
+}
+.profile_container{
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    margin: 30px;
+    width: 100%;
+    gap: 30px;
+}
+
+.profile_left_panel{
+    width: 30%;
+    height: 500px;
+    background-color: bisque;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+.profile_left_panel img{
+    height: 300px;
+    width: 350px;
+    border: 5px solid rgb(20, 20, 21);
+}
+.profile_right_panel{
+    width: 70%;
+    height: 500px;
+    padding: 20px;
+    background-color: blanchedalmond;
+}
+.profile_right_panel input{
+    background-color: rgb(95, 141, 154);
+    padding: 10px;
+}
+.profile_right_panel textarea{
+    background-color: rgb(27, 28, 28);
+    width: 300px;
+    height: 50px;
+    padding: 5px;
+}
 .product{
     width:200px;
     height: 200px;
