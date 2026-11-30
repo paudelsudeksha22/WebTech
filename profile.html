@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Profile Page</title>
+        <link href="style.css" rel="stylesheet">
+    </head>
+    <body>
+<div id="nav_bar">
+    <a href="Home.html" id="home">Home</a>
+    <a href="About_us.html">About_us</a>
+    <a href="Contact.html">Contact</a>
+    <a href="login.html">Login</a>
+    <a href="Register.html">Register</a>
+</div>
+<div class="container">
+    <span>Profile Page</span>
+
+</div>
+<div class="profile_container">
+    <div class="profile_left_panel">
+        <img src="img/profile.jpg" height="250px" width="250px">
+    </div>
+<div class="profile_right_panel">
+    <div>
+    <label>First Name</label>
+    <input type="text" name="first_name" >
+    </div>
+    <div>
+    <label>Last Name</label>
+    <input type="text" name="last_name" >
+    </div>
+    <div>
+    <label>Gender</label>
+            <input type="radio" name="gender" value="M"/>Male
+            <input type="radio" name="gender" value="F"/>Female
+    </div>
+    <div>
+    <label>Address</label>
+    <textarea name="address" rows="5" ></textarea>
+    </div>
+    <div>
+    <label>Phone</label>
+    <input type="text" name="phone" >
+    </div>
+    <div>
+    <label>Email</label>
+    <input type="email" name="email" >
+    </div>
+    <div>
+     <label>Hobbies</label>
+            <input type="checkbox" name="interest[]" value="Reading"/>Reading
+            <input type="checkbox" name="interest[]" value="Travelling"/>Travelling
+            <input type="checkbox" name="interest[]" value="Drawing"/>Drawing
+    </div>
+</div>
+</div>
+</body>
+</html>
